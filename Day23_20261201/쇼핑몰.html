@@ -1,0 +1,183 @@
+<!-- !.쇼핑몰.htlm -->
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>쇼핑몰 메인 페이지</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 할인 배너 */
+        .banner img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            border-radius: 12px;
+        }
+
+        /* 상품 영역 */
+        .product-section {
+            margin-top: 40px;
+        }
+
+        .product-section h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .product img {
+            width: 100%;
+            aspect-ratio: 10 / 7;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+        }
+
+        /* 태블릿 */
+        @media (max-width: 768px) {
+            .product-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .banner img {
+                height: 200px;
+            }
+        }
+
+        /* 모바일 */
+        @media (max-width: 480px) {
+            .container {
+                padding: 12px;
+            }
+
+            .banner img {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- 할인 배너 -->
+        <section class="banner">
+            <img src="https://picsum.photos/id/10/1000/700"
+                 alt="쇼핑몰 할인 이벤트 배너">
+        </section>
+
+        <!-- 상품 목록 -->
+        <section class="product-section">
+            <h2>BEST 상품</h2>
+
+            <div class="product-list">
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/20/1000/700" alt="상품 1">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/21/1000/700" alt="상품 2">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/22/1000/700" alt="상품 3">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/23/1000/700" alt="상품 4">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/24/1000/700" alt="상품 5">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/25/1000/700" alt="상품 6">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/26/1000/700" alt="상품 7">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/27/1000/700" alt="상품 8">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/28/1000/700" alt="상품 9">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/29/1000/700" alt="상품 10">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/30/1000/700" alt="상품 11">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/31/1000/700" alt="상품 12">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/32/1000/700" alt="상품 13">
+                </div>
+
+                <div class="product">
+                    <img src="https://picsum.photos/id/33/1000/700" alt="상품 14">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
+    
+</body>
+</html>
+<!--
+ src : 이미지 주소
+ alt : 이미지에 대한 설명 (상품명 명확하지 않는다 수정)
+ width , height : 설정확인
+ loading : 적절하게 들어갔는지 확인
+ decoding , fetchpriority
+-->

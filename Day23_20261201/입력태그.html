@@ -1,0 +1,89 @@
+<!-- 입력태그.html -->
+
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <h1>사용자들이 입력하는 태그</h1>
+    <p>사용자에게 값을 받는 태그(text_input)</p>
+    <hr>
+
+
+    <h2>input 태그 타입 : radio</h2>
+    <p>둘 중 하나, 혹은 셋중하나 여러개 중에 하나만 선택!</p>
+    <input type="radio" name="성별">남자
+    <input type="radio" name="성별">여자
+
+
+    <hr>
+    <br>
+
+    <h2>input 태그 타입: checkbox</h2>
+    <p> 체크박스 하나 (on/off) ,여러개 선택가능</p>
+    <input type="checkbox">HTML
+    <input type="checkbox">CSS  
+    <input type="checkbox">JS
+    <input type="checkbox">React
+
+
+
+    <h2>input 태그 타입: tel</h2>
+    <p>형식 검사는 없지만 모바일에서 숫자 키패드 나옴</p>
+    <input type="tel" placeholder="010-1234-1234">
+    
+    <!-- input 태그 안에 비밀번호 최소 4자 이상 최대 10이하-->
+    <h2>input 태그 타입 : password</h2>
+    <p>한줄로 비밀번호 입력받는 태그</p>
+    <input type="password" 
+           placeholder="비밀번호"
+           minlength="4"
+           maxlength="10">
+
+    <hr>
+    <br>
+    <h2>input 태그 타임: email</h2>
+    <p>이메일을 입력 받는 한줄 태그</p>
+    <p>@가 없으면 브라우저가 막음 (required)</p>
+    <input type="email" placeholder="text@gmail.com" required>
+
+    <!-- 코드 정렬 ctrl + k + f -->
+    <hr>
+    <br>
+    <hr>
+    <h2>input태그 타입 :text</h2>
+    <p> 한줄 입력창이 생긴다. </p>
+    <input type="text" palceholder="검색어" maxlength="20">
+
+
+    <h2>input태그 타입 :</h2>
+    <p>input 태그 타입으로 버튼을 주면 버튼의 내용표시</p>
+    <p> value </p>
+    <input type="button" value="쫄?">
+
+</body>
+
+</html>
+
+
+
+<!-- 
+    HTML 상자를 그리는 건 아니다!
+    내용에 역할 관계를 붙이는 것!
+    1. 영역의 역할
+        상단? 하단? 메인 중앙 부분?
+    2. 제목의 관계
+        큰 제목 h1 , 그외 중제목 h2,h3
+    3. 내용의 형태
+        표형식,목록,사용자로 부터 입력
+    4. 사용자의 행동
+        다른 페이지 이동 a  태그, 어떤 동작 button
+
+
+-->
